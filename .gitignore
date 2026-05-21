@@ -1,0 +1,36 @@
+# Build
+build/
+cmake-build-*/
+*.o
+*.a
+
+# Output images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+out_*
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Models and data (large files)
+*.onnx
+*.rknn
+*.pt
+*.pth
+*.mp4
+*.avi
+*.mov
+
+# Secrets
+.env
+*.secret
+*.key
+*.pem
